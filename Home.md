@@ -22,13 +22,13 @@ The **Warframe Task Checklist** is a client-side, single-page web application fo
 
 ## Important notes for users of the hosted site
 
-- The hosted version at **[warframetools.com/Task-Checklist](https://warframetools.com/Task-Checklist/)** is updated (if changes were made) at the **weekly reset, 00:00 UTC**, which can cause your local progress to reset. To avoid this, fork the repository and host it yourself, or download the source package from the latest release and run it locally.
+- The hosted version at **[warframetools.com/Task-Checklist](https://warframetools.com/Task-Checklist/)** is updated when a release is pushed. The application *should* save its state between updates. To avoid the potential for losing your save state, fork the repository and host it yourself, or download the source package from the latest release and run it locally.
 - The site uses [Cloudflare Analytics](https://www.cloudflare.com/web-analytics/) for privacy-friendly visitor analytics. Blocking trackers will **not** break the tool.
 
 ## Community
 
 - 🐛 [Bug reports & feature requests](https://github.com/warframe-tools/Task-Checklist/issues)
-- 💬 [Discord server](https://discord.gg/KQ6uQqY6gK)
+- 💬 [Discord server](https://warframetools.com/discord/KQ6uQqY6gK)
 - 📜 Licensed under **GPL-3.0-or-later** — see the [LICENSE](https://github.com/warframe-tools/Task-Checklist/blob/main/LICENSE) file.
 
 **Disclaimer:** This is an unofficial fan-made tool. Warframe and all related assets are the intellectual property of Digital Extremes Ltd. This project is not affiliated with, endorsed by, or sponsored by Digital Extremes Ltd.
